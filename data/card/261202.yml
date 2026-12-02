@@ -1,0 +1,247 @@
+about:
+  description: "Docker-based local PHP+Node.js web development environments"
+  license: Apache-2.0
+  homepage: https://ddev.com
+  head: 37aa9e3
+  archived: false
+  latestVersion: "v1.25.6"
+  latestRelease: "v1.25.6"
+  latestPrerelease: "v1.23.0-rc2"
+  collectedAt: 2026-12-02T21:24:07Z
+timeline:
+  created: 2017-02-01
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-20
+  lastRelease: 2026-11-20
+  lastPrerelease: 2024-04-15
+popularity:
+  star: 3977
+  watcher: 54
+  fork: 726
+  release: 226
+  contributor: 397
+  pullRequest: 5300
+  issue: 3713
+language:
+  Go: 4122265
+  Shell: 702908
+  JavaScript: 285267
+  PHP: 284085
+  NSIS: 102125
+  Makefile: 46968
+  Dockerfile: 45081
+  CSS: 34472
+  HTML: 32559
+  PowerShell: 27120
+  C: 2486
+  Batchfile: 801
+  Go Template: 720
+totalBytes: 5686857
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 1
+    mergedPR: 123
+    openPR: 11
+    closedIssue: 13
+    openIssue: 40
+    commit: 115
+  last60d:
+    since: 2026-10-03
+    release: 2
+    mergedPR: 223
+    openPR: 13
+    closedIssue: 40
+    openIssue: 56
+    commit: 230
+  last90d:
+    since: 2026-09-03
+    release: 2
+    mergedPR: 282
+    openPR: 13
+    closedIssue: 62
+    openIssue: 65
+    commit: 292
+  last180d:
+    since: 2026-06-05
+    release: 4
+    mergedPR: 503
+    openPR: 13
+    closedIssue: 135
+    openIssue: 99
+    commit: 503
+  last360d:
+    since: 2025-12-07
+    release: 7
+    mergedPR: 794
+    openPR: 13
+    closedIssue: 287
+    openIssue: 125
+    commit: 796
+  last720d:
+    since: 2024-12-12
+    release: 16
+    mergedPR: 1385
+    openPR: 13
+    closedIssue: 639
+    openIssue: 154
+    commit: 1398
+total:
+  release: 226
+  mergedPR: 4758
+  openPR: 13
+  closedIssue: 3518
+  openIssue: 195
+  commit: 5019
+---
+path: /home/runner/.x-repo/github.com/ddev/ddev
+collectedAt: 2026-12-02T21:24:33Z
+loc:
+  Go:
+    code: 934603
+    comments: 215592
+    blanks: 130175
+    files: 4476
+  AssemblyGAS:
+    code: 19591
+    comments: 1852
+    blanks: 3692
+    files: 67
+  Sh:
+    code: 10691
+    comments: 2475
+    blanks: 1829
+    files: 132
+  Bitbake:
+    code: 10364
+    comments: 8141
+    blanks: 2427
+    files: 138
+  JavaScript:
+    code: 5833
+    comments: 945
+    blanks: 510
+    files: 22
+  Json:
+    code: 4892
+    comments: 0
+    blanks: 8
+    files: 24
+  Ini:
+    code: 4488
+    comments: 12643
+    blanks: 3079
+    files: 100
+  Yaml:
+    code: 3964
+    comments: 797
+    blanks: 475
+    files: 167
+  Php:
+    code: 2626
+    comments: 10431
+    blanks: 1086
+    files: 87
+  Makefile:
+    code: 1349
+    comments: 276
+    blanks: 399
+    files: 28
+  Protobuf:
+    code: 1076
+    comments: 358
+    blanks: 261
+    files: 12
+  Bash:
+    code: 1057
+    comments: 675
+    blanks: 292
+    files: 91
+  Sql:
+    code: 974
+    comments: 609
+    blanks: 530
+    files: 26
+  Dockerfile:
+    code: 686
+    comments: 233
+    blanks: 161
+    files: 14
+  Html:
+    code: 645
+    comments: 30
+    blanks: 39
+    files: 12
+  Css:
+    code: 628
+    comments: 50
+    blanks: 52
+    files: 3
+  PowerShell:
+    code: 218
+    comments: 79
+    blanks: 64
+    files: 7
+  Hcl:
+    code: 199
+    comments: 3
+    blanks: 34
+    files: 2
+  ABNF:
+    code: 129
+    comments: 37
+    blanks: 80
+    files: 1
+  C:
+    code: 80
+    comments: 36
+    blanks: 20
+    files: 3
+  Nix:
+    code: 76
+    comments: 1
+    blanks: 15
+    files: 3
+  Xml:
+    code: 71
+    comments: 36
+    blanks: 1
+    files: 2
+  Svg:
+    code: 19
+    comments: 0
+    blanks: 0
+    files: 19
+  Fish:
+    code: 7
+    comments: 8
+    blanks: 3
+    files: 1
+  Zsh:
+    code: 7
+    comments: 6
+    blanks: 3
+    files: 1
+  ForgeConfig:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 31508
+    blanks: 14267
+    files: 337
+  Text:
+    code: 0
+    comments: 2545
+    blanks: 310
+    files: 101
+total:
+  code: 1012936
+  comments: 290955
+  blanks: 160921
+  files: 5877
+---
+
+---
