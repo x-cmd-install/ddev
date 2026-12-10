@@ -14,11 +14,11 @@ x install ddev
 
 ## Code insight
 
-Total: **1,006,834** lines of code across **4854** files in the top 5 languages.
+Total: **1,006,854** lines of code across **4854** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 936,997 | 215,657 | 130,444 | 4493 |
+| Go | 937,017 | 215,663 | 130,445 | 4493 |
 | AssemblyGAS | 19,591 | 1,852 | 3,692 | 67 |
 | Sh | 10,769 | 2,474 | 1,833 | 132 |
 | Bitbake | 10,379 | 8,912 | 2,578 | 139 |
@@ -33,27 +33,27 @@ Total: **1,006,834** lines of code across **4854** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.25.6` (2026-11-20)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 3,977 · **Forks**: 726 · **Open issues**: 3,734 · **Contributors**: 400
+- **Stars**: 3,979 · **Forks**: 725 · **Open issues**: 3,736 · **Contributors**: 400
 
 ## Totals (cumulative)
 
-- **Releases**: 226 · **Merged PRs**: 4811 · **Open PRs**: 9 · **Closed issues**: 3547 · **Open issues**: 187 · **Commits**: 5071
+- **Releases**: 226 · **Merged PRs**: 4817 · **Open PRs**: 12 · **Closed issues**: 3549 · **Open issues**: 187 · **Commits**: 5076
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 144 | 7 | 35 | 31 | 133 |
-| last60d | 2026-10-10 | 2 | 260 | 9 | 61 | 46 | 256 |
-| 90d | 2026-09-10 | 2 | 327 | 9 | 87 | 57 | 326 |
-| last180d | 2026-06-12 | 4 | 543 | 9 | 159 | 88 | 542 |
-| 360d | 2025-12-14 | 7 | 839 | 9 | 311 | 116 | 839 |
-| last720d | 2024-12-19 | 16 | 1435 | 9 | 668 | 146 | 1443 |
+| 30d | 2026-11-10 | 1 | 149 | 10 | 36 | 32 | 138 |
+| last60d | 2026-10-11 | 2 | 263 | 12 | 61 | 47 | 261 |
+| 90d | 2026-09-11 | 2 | 332 | 12 | 88 | 57 | 331 |
+| last180d | 2026-06-13 | 4 | 548 | 12 | 161 | 87 | 547 |
+| 360d | 2025-12-15 | 7 | 841 | 12 | 313 | 116 | 844 |
+| last720d | 2024-12-20 | 16 | 1441 | 12 | 670 | 145 | 1447 |
 
 ## Release assets
 
@@ -78,6 +78,14 @@ Total: **1,006,834** lines of code across **4854** files in the top 5 languages.
 | [ddev_windows_amd64_installer.v1.25.6.exe](https://github.com/ddev/ddev/releases/download/v1.25.6/ddev_windows_amd64_installer.v1.25.6.exe) | 37.9 MiB | `native/win/x64` |
 | [ddev_windows_arm64_installer.v1.25.6.exe](https://github.com/ddev/ddev/releases/download/v1.25.6/ddev_windows_arm64_installer.v1.25.6.exe) | 34.3 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/ddev). **6** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.25.6` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for ddev lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ddev` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +95,4 @@ Install metadata for ddev lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:05:34Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:27:48Z._
