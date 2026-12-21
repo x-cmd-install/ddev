@@ -38,22 +38,22 @@ Total: **1,011,435** lines of code across **4903** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,991 · **Forks**: 724 · **Open issues**: 3,751 · **Contributors**: 399
+- **Stars**: 3,992 · **Forks**: 724 · **Open issues**: 3,751 · **Contributors**: 399
 
 ## Totals (cumulative)
 
-- **Releases**: 226 · **Merged PRs**: 4871 · **Open PRs**: 13 · **Closed issues**: 3566 · **Open issues**: 185 · **Commits**: 5130
+- **Releases**: 226 · **Merged PRs**: 4871 · **Open PRs**: 14 · **Closed issues**: 3566 · **Open issues**: 185 · **Commits**: 5130
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 152 | 11 | 44 | 28 | 0 |
-| last60d | 2026-10-21 | 2 | 271 | 12 | 67 | 40 | 0 |
-| 90d | 2026-09-21 | 2 | 371 | 13 | 94 | 54 | 0 |
-| last180d | 2026-06-23 | 4 | 574 | 13 | 164 | 85 | 0 |
-| 360d | 2025-12-25 | 7 | 878 | 13 | 315 | 115 | 0 |
-| last720d | 2024-12-30 | 16 | 1480 | 13 | 682 | 144 | 1489 |
+| 30d | 2026-11-21 | 0 | 150 | 12 | 42 | 28 | 134 |
+| last60d | 2026-10-22 | 2 | 269 | 13 | 62 | 39 | 259 |
+| 90d | 2026-09-22 | 2 | 367 | 14 | 91 | 54 | 368 |
+| last180d | 2026-06-24 | 4 | 571 | 14 | 162 | 85 | 562 |
+| 360d | 2025-12-26 | 7 | 878 | 14 | 314 | 115 | 875 |
+| last720d | 2024-12-31 | 16 | 1480 | 14 | 682 | 144 | 1485 |
 
 ## Release assets
 
@@ -78,6 +78,14 @@ Total: **1,011,435** lines of code across **4903** files in the top 5 languages.
 | [ddev_windows_amd64_installer.v1.25.6.exe](https://github.com/ddev/ddev/releases/download/v1.25.6/ddev_windows_amd64_installer.v1.25.6.exe) | 37.9 MiB | `native/win/x64` |
 | [ddev_windows_arm64_installer.v1.25.6.exe](https://github.com/ddev/ddev/releases/download/v1.25.6/ddev_windows_arm64_installer.v1.25.6.exe) | 34.3 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/ddev). **6** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.25.6` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for ddev lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ddev` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +95,4 @@ Install metadata for ddev lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:44:57Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:15:09Z._
