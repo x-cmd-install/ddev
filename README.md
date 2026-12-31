@@ -14,13 +14,13 @@ x install ddev
 
 ## Code insight
 
-Total: **1,012,875** lines of code across **4912** files in the top 5 languages.
+Total: **1,013,343** lines of code across **4916** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 942,426 | 216,260 | 131,127 | 4546 |
+| Go | 942,823 | 216,278 | 131,157 | 4549 |
 | AssemblyGAS | 19,596 | 1,860 | 3,697 | 68 |
-| Sh | 10,997 | 2,546 | 1,864 | 136 |
+| Sh | 11,064 | 2,575 | 1,872 | 137 |
 | Bitbake | 10,379 | 8,916 | 2,578 | 139 |
 | JavaScript | 5,985 | 942 | 518 | 23 |
 
@@ -32,28 +32,28 @@ Total: **1,012,875** lines of code across **4912** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.26.0-alpha1` (2026-11-20)
-- **Last commit**: 2026-12-30
+- **Latest**: `v1.26.0-alpha2` (2026-11-20)
+- **Last commit**: 2026-12-31
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 3,996 · **Forks**: 726 · **Open issues**: 3,764 · **Contributors**: 401
+- **Stars**: 3,996 · **Forks**: 728 · **Open issues**: 3,766 · **Contributors**: 402
 
 ## Totals (cumulative)
 
-- **Releases**: 227 · **Merged PRs**: 4930 · **Open PRs**: 14 · **Closed issues**: 3579 · **Open issues**: 185 · **Commits**: 5189
+- **Releases**: 228 · **Merged PRs**: 4939 · **Open PRs**: 12 · **Closed issues**: 3582 · **Open issues**: 184 · **Commits**: 5198
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 170 | 12 | 36 | 20 | 164 |
-| last60d | 2026-10-31 | 2 | 306 | 13 | 65 | 42 | 292 |
-| 90d | 2026-10-01 | 3 | 400 | 14 | 97 | 52 | 402 |
-| last180d | 2026-07-03 | 5 | 608 | 14 | 169 | 85 | 606 |
-| 360d | 2026-01-04 | 8 | 924 | 14 | 319 | 113 | 925 |
-| last720d | 2025-01-09 | 17 | 1529 | 14 | 690 | 145 | 1535 |
+| 30d | 2026-12-01 | 2 | 173 | 10 | 37 | 19 | 173 |
+| last60d | 2026-11-01 | 3 | 306 | 11 | 67 | 41 | 301 |
+| 90d | 2026-10-02 | 4 | 405 | 12 | 98 | 51 | 411 |
+| last180d | 2026-07-04 | 6 | 613 | 12 | 172 | 84 | 615 |
+| 360d | 2026-01-05 | 9 | 931 | 12 | 322 | 112 | 934 |
+| last720d | 2025-01-10 | 18 | 1537 | 12 | 693 | 144 | 1543 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for ddev lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:00:01Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:00:39Z._
