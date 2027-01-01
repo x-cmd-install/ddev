@@ -14,11 +14,11 @@ x install ddev
 
 ## Code insight
 
-Total: **1,013,343** lines of code across **4916** files in the top 5 languages.
+Total: **1,013,408** lines of code across **4916** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 942,823 | 216,278 | 131,157 | 4549 |
+| Go | 942,888 | 216,288 | 131,164 | 4549 |
 | AssemblyGAS | 19,596 | 1,860 | 3,697 | 68 |
 | Sh | 11,064 | 2,575 | 1,872 | 137 |
 | Bitbake | 10,379 | 8,916 | 2,578 | 139 |
@@ -38,22 +38,22 @@ Total: **1,013,343** lines of code across **4916** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,996 · **Forks**: 728 · **Open issues**: 3,766 · **Contributors**: 402
+- **Stars**: 3,998 · **Forks**: 727 · **Open issues**: 3,767 · **Contributors**: 402
 
 ## Totals (cumulative)
 
-- **Releases**: 228 · **Merged PRs**: 4939 · **Open PRs**: 12 · **Closed issues**: 3582 · **Open issues**: 184 · **Commits**: 5198
+- **Releases**: 228 · **Merged PRs**: 4942 · **Open PRs**: 16 · **Closed issues**: 3584 · **Open issues**: 183 · **Commits**: 5201
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 173 | 10 | 37 | 19 | 173 |
-| last60d | 2026-11-01 | 3 | 306 | 11 | 67 | 41 | 301 |
-| 90d | 2026-10-02 | 4 | 405 | 12 | 98 | 51 | 411 |
-| last180d | 2026-07-04 | 6 | 613 | 12 | 172 | 84 | 615 |
-| 360d | 2026-01-05 | 9 | 931 | 12 | 322 | 112 | 934 |
-| last720d | 2025-01-10 | 18 | 1537 | 12 | 693 | 144 | 1543 |
+| 30d | 2026-12-02 | 2 | 174 | 14 | 35 | 19 | 176 |
+| last60d | 2026-11-02 | 3 | 306 | 15 | 67 | 40 | 304 |
+| 90d | 2026-10-03 | 4 | 407 | 16 | 100 | 50 | 414 |
+| last180d | 2026-07-05 | 6 | 615 | 16 | 174 | 83 | 618 |
+| 360d | 2026-01-06 | 9 | 934 | 16 | 324 | 111 | 937 |
+| last720d | 2025-01-11 | 18 | 1540 | 16 | 693 | 143 | 1544 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for ddev lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:00:39Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:31:40Z._
